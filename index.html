@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header>
+        <h1>
+            <style>
+                .small1 {
+                    font-size: 25px;
+                    color: black;
+                }
+                .small2 {
+                    font-size: 20px;
+                    color: black;
+                }
+                .custom-font {
+                    font-family: 'PlemolJP',sans-serif;
+                }
+            </style>
+           <span class="small1">見に行けないなら作ればいい！</span>
+           <span class="small2"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~人工オーロラの生成~</span> 
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="index.html#about">探究について</a></li>
+                <li><a href="index.html#experiment">実験内容</a></li>
+                <li><a href="index.html#other">その他</a></li>
+                <li><a href="index.html#contact">質問箱</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- ヒーローセクション -->
+    <section class="hero">
+        <h2>見に行けないなら作ればい！</h2>
+        <p>~人工オーロラの生成~</p>
+        <a href="#about">
+            <img src="img\down.png" alt="下へスクロール">
+        </a>
+    </section>
+    <!-- メイン -->
+    <main>
+        <section class="main-section about" id="about">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>
+                        About Exploration
+                        <span>探究について</span>
+                    </h2>
+                </div>
+                <div class="layout">
+                    <div class="image">
+                        <img src="img\about.png" alt="SS探究のロゴ">
+                    </div>
+                    <div class="text">
+                        <h3>探究について</h3>
+                        <p>高校二年の時、人工でオーロラを生成する探究を行った。
+                        先生方のサポートのもと、学校にあった道具をもとに足りないものは自分たちで買ったり作ったりして行った。
+                        論文調査も行い、実際に静岡大学の教授に話を伺いに行くなどもした。
+                        一年間探究に力を注いだ結果、入賞や特別賞を獲得することができた。</p>
+                    </div>
+                 </div>
+            </div>
+        </section>
+        <section class="main-section experiment" id="experiment">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>Experiment</h2>
+                    <span>実験内容</span>
+                    <a href="#expeliment"></a>
+                </div>
+<!--実験方法-->
+                <div>
+                    <div class="layout1">
+                        <div class="image1">
+                         <img src="img\実験道具.jpg" alt="実験道具">
+                        </div>
+                        <div class="text1">
+                            <h3>実験方法</h3>
+                            <p>電源装置、真空デシケーターを中心に、ネオジウム磁石や金属球などを使用し実験を行った。
+                            実験方法としては、コードを通すための穴をあけたゴム栓を真空デシケーターにつけ穴を塞ぎ、真空空間ができたら電源装置を使って真空内に電気を流す。
+                            成功すると、中に磁石を入れた半円型の模擬地球の周りにオーロラが発生するという仕組みである。</p>
+                        </div>
+                    </div>
+                    
+                </div>
+<!-- 実験結果 -->
+                <div>
+                    <div class="layout2">
+                        <div class="image2">
+                            <img src="img\オーロラ4.jpg" alt="実験結果">
+                        </div>
+                        <div class="text2">
+                            <h3>実験結果</h3>
+                            <p>隙間から空気が入り上手く真空空間が作れなかったり、オーロラの光が広がらず線上になってしまったり、失敗を何度も繰り返した。何回もの実験を繰り返し改善していった結果、模擬地球の周りにオーロラの傘ができ電子が帯電され、オーロラのような光が発生した。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="main-section other" id="other">
+            <div slass="container">
+                <div class="layout">
+                    <div class="text3">
+                        <div class="heading-group">
+                            <h2>other</h2>
+                            <span>その他</span>
+                        </div>
+                        <dl>
+                            <dt>住所</dt>
+                            <dd>〒123-0001 東京都渋谷区渋谷1-2-3</dd>
+                            <dt>電話番号</dt>
+                            <dd>03-1234-5678</dd>
+                            <dt>YouTube</dt>
+                            <dd><button onclick="location.href='YouTube.html'">YouTubeページへ</button></dd>
+                        </dl>
+                    </div>
+                        <div class="map">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2462.6586075841715!2d138.18330060000002!3d36.0077979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c50e71f7adf49%3A0x2a9c9bdd30254f00!2z5YWs56uL6KuP6Kiq5p2x5Lqs55CG56eR5aSn5a2m!5e1!3m2!1sja!2sjp!4v1749449415486!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                </div>
+            </div>
+        </section>
+        <section class="main-section contact" id="contact">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>Contact</h2>
+                    <span>質問箱</span>
+                </div>
+                <p>何か質問がございましたらお気軽にお送りください。</p>
+                <div class="layout">
+                    <div class="tel">
+                        <p class="label">電話でお問い合わせ</p>
+                        <a href="tel:0312345678" class="number">
+                            <img src="img/icon-tel.svg" alt="電話アイコン">
+                            03-1234-5678
+                        </a>
+                    </div>
+                    <div class="form">
+                        <p class="label">フォームでお問い合わせ</p>
+                        <a href="contact.html" class="button">お問い合わせフォームへ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
